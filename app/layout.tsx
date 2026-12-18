@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
-import { RenovationBanner } from '@/components/RenovationBanner';
+import { ClosureBanner } from '@/components/ClosureBanner';
 // import { Inter } from "next/font/google";
 import "./styles/globals.css";
 
@@ -26,7 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <Navbar />
-        <RenovationBanner />
+        <ClosureBanner />
         <div id="root">{children}</div>
         <Footer/>
       </body>
